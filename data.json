@@ -1,0 +1,18 @@
+[
+    {
+        "name": "Prem",
+        "age": 21,
+        "email": "prem@gmail.com",
+        "pin": 1234,
+        "accountNo": "S4L36^w",
+        "balance": 0
+    },
+    {
+        "name": "Pkshah",
+        "age": 22,
+        "email": "kumar@gmail.com",
+        "pin": 6767,
+        "accountNo": "989Dx!K",
+        "balance": 2077
+    }
+]
